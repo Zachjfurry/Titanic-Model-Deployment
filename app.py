@@ -50,7 +50,6 @@ if submitted:
         "Pclass": pclass, "Sex": sex, "Age": age, "SibSp": sibsp,
         "Fare": fare, "Embarked": {"Southampton": "S", "Cherbourg": "C", "Queenstown": "Q"}[port]
     }])
-    raise NotImplementedError("Complete TODO 3")
 
     
     # TODO 4: Write the code here. Use the fitted pipeline to predict the class for raw
